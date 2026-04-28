@@ -4,7 +4,7 @@
 http://dmi3y-tv.online/hls/T2/CH_TNT_4.m3u8
 #EXTINF:-1 ,ТНТ INTERNATIONAL
 #EXTGRP:Развлекательные
-http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TNT_INTERNATIONAL.m3u8
+http:\\stream-tv.ew21.ru\019\video.m3u8?hash=TN66TE4YB
 #EXTINF:-1  tvg-id="sts" ,СТС
 #EXTGRP:Развлекательные
 http://dmi3y-tv6.ru/hls/DVB-T2/CH_STS.m3u8
