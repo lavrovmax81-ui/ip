@@ -1,0 +1,359 @@
+#EXTM3U 
+#EXTINF:-1 ,ТНТ +4.m3u8
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/T2/CH_TNT_4.m3u8
+#EXTINF:-1 ,ТНТ INTERNATIONAL
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TNT_INTERNATIONAL.m3u8
+#EXTINF:-1  tvg-id="sts" ,СТС
+#EXTGRP:Развлекательные
+http://dmi3y-tv6.ru/hls/DVB-T2/CH_STS.m3u8
+#EXTINF:-1  tvg-id="sts-pl4" ,СТС +4
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/T2/CH_STS_4.m3u8
+#EXTINF:-1  tvg-id="rentv" ,РЕН ТВ
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/T2/CH_RENTV_4.m3u8
+#EXTINF:-1 ,РЕН ТВ_INTERNATIONAL.m3u8
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/T2/CH_RENTV_INTERNATIONAL.m3u8
+#EXTINF:-1  tvg-id="solnce" ,Солнце
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/CH_SOLNCE.m3u8
+#EXTINF:-1  tvg-id="muztv" ,МузТВ
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/T2/CH_MUZTV_4.m3u8
+#EXTINF:-1  tvg-id="piatnica" ,Пятница
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/T2/CH_FRIDAY_4.m3u8
+#EXTINF:-1  tvg-id="tv3-ru" ,ТВ3
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/T2/CH_TV3.m3u8
+#EXTINF:-1  tvg-id="360-podmoskovie" ,360
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/CH_360TV.m3u8
+#EXTINF:-1 ,Праздник
+#EXTGRP:Развлекательные
+http://dmi3y-tv.online/hls/smotrim/CH_PRAZDNIK.m3u8
+#EXTINF:-1  tvg-id="avto24" ,Авто 24
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_AVTO24.m3u8
+#EXTINF:-1  tvg-id="doktor" ,Доктор
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/CH_DOKTOR.m3u8
+#EXTINF:-1 ,Праздник
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/smotrim/CH_PRAZDNIK.m3u8
+#EXTINF:-1  tvg-id="sarafan" ,Сарафан
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_SARAFAN.m3u8
+#EXTINF:-1  tvg-id="perec-int" ,Перец
+#EXTGRP:Развлекательные
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_PERETZ_INTERNATIONAL.m3u8
+#EXTINF:-1  tvg-id="start-world" ,START WORLD
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_START_WORLD.m3u8
+#EXTINF:-1  tvg-id="texno-24" ,Т24
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_T24.m3u8
+#EXTINF:-1 ,Тех лет ТВ
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TEXLET_TV.m3u8
+#EXTINF:-1  tvg-id="start-air" ,START AIR
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_START_AIR.m3u8
+#EXTINF:-1  tvg-id="kinopokaz" ,Кинопоказ
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_KINOPOKAZ.m3u8
+#EXTINF:-1 ,Любовь
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/smotrim/CH_LYUBOV.m3u8
+#EXTINF:-1 ,Кино и сериалы
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/smotrim/CH_KINO_I_SERIALY.m3u8
+#EXTINF:-1 ,Мужское
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/smotrim/CH_MUZHSKOE.m3u8
+#EXTINF:-1 ,Классика
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/smotrim/CH_CLASSICA.m3u8
+#EXTINF:-1  tvg-id="kino-tv" ,Кино ТВ
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/CH_KINOTV.m3u8
+#EXTINF:-1 ,Синема
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/CH_CINEMA.m3u8
+#EXTINF:-1  tvg-id="evrokino" ,Еврокино
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/CH_EVROKINO.m3u8
+#EXTINF:-1  tvg-id="nst" ,НСТ
+#EXTGRP:Кино
+http://dmi3y-tv.online/hls/CH_NST.m3u8
+#EXTINF:-1 ,Киноман
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_KINOMAN.m3u8
+#EXTINF:-1  tvg-id="tvxxi" ,TV21
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_TVXXI.m3u8
+#EXTINF:-1  tvg-id="11kanal-usole" ,Феникс плюс Кино
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_FENIKSPLUSKINO.m3u8
+#EXTINF:-1  tvg-id="sovkino" ,Советское кино
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_SOVETSKOEKINO.m3u8
+#EXTINF:-1  tvg-id="tv1000" , viju TV1000
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TV1000.m3u8
+#EXTINF:-1  tvg-id="tv1000-action" , viju TV1000 Action
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TV1000ACTION.m3u8
+#EXTINF:-1  tvg-id="tv1000-russkoe-kino" , viju TV1000 Русское кино
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TV1000RUSSKOEKINO.m3u8
+#EXTINF:-1  tvg-id="viju-tv1000-novella" , viju TV1000 новелла
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TV1000NOVELLA.m3u8
+#EXTINF:-1  tvg-id="viju-tv1000-romantica" ,viju TV1000 romantica
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TV1000ROMANTICA.m3u8
+#EXTINF:-1  tvg-id="novellatv" ,Novella TV
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_NOVELLATV.m3u8
+#EXTINF:-1  tvg-id="domkino" ,Дом кино
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_DOMKINO.m3u8
+#EXTINF:-1  tvg-id="domkino-premium" ,Дом Кино Премиум
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_DOMKINOPREMIUM.m3u8
+#EXTINF:-1 ,SCI-FI
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_TOCHKA_SCI-FI.m3u8
+#EXTINF:-1 ,BLACK
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_TOCHKA_BLACK.m3u8
+#EXTINF:-1 ,RED
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_TOCHKA_RED.m3u8
+#EXTINF:-1 ,Иллюзион
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_ILLUZION_PLUS.m3u8
+#EXTINF:-1  tvg-id="russky-illuzion" ,Русский иллюзион
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_RUSSKIY_ILLUZION.m3u8
+#EXTINF:-1 ,Кино Классика
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_MOVIE_CLASSIC.m3u8
+#EXTINF:-1 ,MUVITV
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_MUVITV.m3u8
+#EXTINF:-1  tvg-id="vip-premiere" ,VIP PREMIERE
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_VIP_PREMIERE.m3u8
+#EXTINF:-1  tvg-id="vip-megahit" ,VIP MEGAHIT
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_VIP_MEGAHIT.m3u8
+#EXTINF:-1  tvg-id="vip-comedy" ,VIP COMEDY
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_VIP_COMEDY.m3u8
+#EXTINF:-1  tvg-id="vip-serial" ,VIP SERIAL
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_VIP_SERIAL.m3u8
+#EXTINF:-1  tvg-id="nash-kinopokaz" ,Наш Кинопоказ
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_NASH_KINOPOKAZ.m3u8
+#EXTINF:-1 ,VHS-KA
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_VHS-KA.m3u8
+#EXTINF:-1  tvg-id="mosfilm" ,Мосфильм
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_MOSFILM_ZK.m3u8
+#EXTINF:-1  tvg-id="kineko" ,Кинеко
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_KINEKO.m3u8
+#EXTINF:-1  tvg-id="sapfir" ,Сапфир
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_SAPFIR.m3u8
+#EXTINF:-1 ,AMEDIAII
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_AMEDIAII.m3u8
+#EXTINF:-1  tvg-id="amedia-hit" ,AMEDIA HIT
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_AMEDIA_HIT.m3u8
+#EXTINF:-1  tvg-id="amedia-premium" ,AMEDIA PREMIUM
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_AMEDIA_PREMIUM.m3u8
+#EXTINF:-1 ,FILMBOX
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_FILMBOX.m3u8
+#EXTINF:-1  tvg-id="foxlife" ,FOX LIFE
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_FOX_LIFE.m3u8
+#EXTINF:-1 ,DORAMA
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_DORAMA.m3u8
+#EXTINF:-1  tvg-id="hollywood" ,HOLLYWOOD
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_HOLLYWOOD.m3u8
+#EXTINF:-1  tvg-id="bollywood-hd" ,BOLLYWOOD
+#EXTGRP:Кино
+http://dmitry-tv.ddns.net/hls/CH_BOLLYWOOD.m3u8
+#EXTINF:-1  tvg-id="karusel" ,Карусель
+#EXTGRP:Мульты
+http://dmi3y-tv.online/hls/smotrim/T2/CH_KARUSEL.m3u8
+#EXTINF:-1  tvg-id="karusel-pl4" ,Карусель +4
+#EXTGRP:Мульты
+http://dmi3y-tv.online/hls/T2/CH_KARUSEL_4.m3u8
+#EXTINF:-1 ,Детское
+#EXTGRP:Мульты
+http://dmi3y-tv.online/hls/smotrim/CH_DETSKOE.m3u8
+#EXTINF:-1  tvg-id="detsky-mir" ,Детский мир
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/CH_DETSKIY_MIR.m3u8
+#EXTINF:-1  tvg-id="mult" ,Мульт
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_MULT.m3u8
+#EXTINF:-1  tvg-id="ryzhy" ,Рыжий
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/CH_RYZHIY.m3u8
+#EXTINF:-1  tvg-id="liova" ,Лёва
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_LEVA.m3u8
+#EXTINF:-1  tvg-id="o_" ,О!
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_O.m3u8
+#EXTINF:-1  tvg-id="multimania" ,Мультиландия
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_MULTILANDIYA.m3u8
+#EXTINF:-1  tvg-id="zal-10-tricolor" ,Советские мультфильмы
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_SOVETSKIEMULTFILMY.m3u8
+#EXTINF:-1  tvg-id="detsky" ,Уникум
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_UNIKUM.m3u8
+#EXTINF:-1  tvg-id="sts-kids-hd" ,СТС KIDS
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_STS_KIDS.m3u8
+#EXTINF:-1  tvg-id="kinomult" ,Киномульт
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_KINOMULT.m3u8
+#EXTINF:-1  tvg-id="ducktv" ,DUCKTV
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_DUCKTV.m3u8
+#EXTINF:-1  tvg-id="cartoon-classics" ,CARTOON CLASSICS
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_CARTOON_CLASSICS.m3u8
+#EXTINF:-1  tvg-id="da-vinci" ,Da Vinci
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/CH_DAVINCI.m3u8
+#EXTINF:-1  tvg-id="ginger-hd" ,Капитан Фантастика
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/CH_KAPITAN_FANTASTIKA.m3u8
+#EXTINF:-1  tvg-id="tiji" ,TIJI
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/CH_TIJI.m3u8
+#EXTINF:-1  tvg-id="gulli-girl" ,GULLI GIRL
+#EXTGRP:Мульты
+http://dmitry-tv.ddns.net/hls/CH_GULLI_GIRL.m3u8
+#EXTINF:-1 ,Военное ТВ
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_VOENTV.m3u8
+#EXTINF:-1  tvg-id="discovery-channel" ,DISCOVERY CHANNEL
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_DISCOVERY_CHANNEL.m3u8
+#EXTINF:-1  tvg-id="zhivi-aktivno" ,Живи активно
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_ZHIVI_AKTIVNO.m3u8
+#EXTINF:-1  tvg-id="moya-planeta" ,Моя планета
+#EXTGRP:Позновательный
+http://dmi3y-tv.online/hls/CH_MOYA_PLANETA.m3u8
+#EXTINF:-1  tvg-id="nauka" ,Наука
+#EXTGRP:Позновательный
+http://dmi3y-tv.online/hls/CH_NAUKA20.m3u8
+#EXTINF:-1  tvg-id="epic" ,EPiC
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_EPiC.m3u8
+#EXTINF:-1  tvg-id="terra-ru" ,TERRA
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TERRA.m3u8
+#EXTINF:-1  tvg-id="moya-planeta" ,Моя планета
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_MOYA_PLANETA.m3u8
+#EXTINF:-1  tvg-id="nauka-20" ,Наука 2.0
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_NAUKA20.m3u8
+#EXTINF:-1 ,Факты
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/smotrim/CH_FAKTY.m3u8
+#EXTINF:-1  tvg-id="viasat-explore" ,VIASAT EXPLORE
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_VIASAT_EXPLORE.m3u8
+#EXTINF:-1  tvg-id="viasat-history" ,VIASAT HISTORY
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_VIASAT_HISTORY.m3u8
+#EXTINF:-1  tvg-id="viasat-nature" ,VIASAT NATURE
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_VIASAT_NATURE.m3u8
+#EXTINF:-1  tvg-id="viasat-nature-history-hd" ,viju+ Planet 
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_VIASAT_PLANET.m3u8
+#EXTINF:-1  tvg-id="travel-adventure" ,Travel+Adventure
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_TRAVELPLUSADVENTURE.m3u8
+#EXTINF:-1 ,Зоопарк
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_ZOOPARK.m3u8
+#EXTINF:-1  tvg-id="neizvestnaya-planeta" ,Неизвестная планета
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_UNKNOWN_PLANET.m3u8
+#EXTINF:-1  tvg-id="nano-tv" ,Нано
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_NANO.m3u8
+#EXTINF:-1  tvg-id="bobior" ,Бобер
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_BOBER.m3u8
+#EXTINF:-1 ,TERRA INCOGNITA
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/blrus/voka/CH_TERRA_INCOGNITA.m3u8
+#EXTINF:-1  tvg-id="history-ru" ,HISTORY
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_HISTORY.m3u8
+#EXTINF:-1  tvg-id="galaxy-tv" ,GALAXY TV
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_GALAXYTV.m3u8
+#EXTINF:-1  tvg-id="national-geographic" ,NATIONAL GEOGRAPHIC
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_NATIONALGEOGRAPHIC.m3u8
+#EXTINF:-1  tvg-id="zagorodny" ,Загородный
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_ZAGORODNY.m3u8
+#EXTINF:-1  tvg-id="istoria" ,История
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_ISTORIA.m3u8
+#EXTINF:-1  tvg-id="eureka-hd" ,Первый Космический
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_1KOSMICHESKIY.m3u8
+#EXTINF:-1  tvg-id="prikluchenia-hd" ,Приключения HD
+#EXTGRP:Позновательный
+http://dmitry-tv.ddns.net/hls/CH_PRIKLYUCHENIYA.m3u8
+#EXTINF:-1  tvg-id="ntv" ,НТВ
+#EXTGRP:Новости
+http://dmi3y-tv.online/hls/T2/CH_NTV.m3u8
+#EXTINF:-1  tvg-id="5kanal-ua" ,5 Канал
+#EXTGRP:Новости
+http://dmi3y-tv.online/hls/T2/CH_5TV_4.m3u8
+#EXTINF:-1  tvg-id="kultura" ,Культура
+#EXTGRP:Новости
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAK.m3u8
+#EXTINF:-1  tvg-id="rossia-24" ,Россия 24
+#EXTGRP:Новости
+http://dmi3y-tv.online/hls/T2/CH_RUSSIA24.m3u8
+#EXTINF:-1  tvg-id="tvcentr" ,ТВЦ
+#EXTGRP:Новости
+http://dmi3y-tv.online/hls/T2/CH_TVC_4.m3u8
+#EXTINF:-1  tvg-id="8kanal-ru" ,8 канал
+#EXTGRP:Новости
+http://dmi3y-tv.online/hls/CH_8CHANNELHD.m3u8
+#EXTINF:-1  tvg-id="tumenskoe-vremia" ,Тюменское время
+#EXTGRP:Новости
+http://dmi3y-tv.online/hls/zabava/region/TUM/CH_TUMVREMYA.m3u8
+#EXT-X-ENDLIST
